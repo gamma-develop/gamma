@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://githubusercontent.com" style="width: 69%" alt="logo">
+    <img src="assets/gamma_logo.jpg" style="width: 69%" alt="Gamma Logo">
 </p>
 
 ![Minecraft](https://shields.io)
