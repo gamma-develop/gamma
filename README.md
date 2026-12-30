@@ -93,11 +93,6 @@ Add `--msa --msa-no-dialog` to your CLI arguments to enable MSA authentication w
     </picture>
 </a>
 
-## Thanks to...
-
-[![GitHub contributors](https://contrib.rocks)](https://github.com)
-
-We need the help of the community to support the growth of this project. Whether that be developers contributing to the codebase, creating plugins, or users giving feedback.
 
 ---
 
