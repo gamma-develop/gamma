@@ -8,13 +8,14 @@
 Gamma is a free, open-source Minecraft Fabric utility mod focused on automation.
 
 <p align="center">
-    <a href="https://discord.gg/3y3ah5BtjB">
+    <a href="https://discord.gg/pA3E3RTsWx">
       <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://api.weblutions.com/discord/invite/3y3ah5BtjB/light">
-        <img src="https://api.weblutions.com/discord/invite/3y3ah5BtjB" alt="Join the Gamma Discord server">
+        <source media="(prefers-color-scheme: light)" srcset="https://weblutions.com">
+        <img src="https://weblutions.com" alt="Join the Gamma Discord server">
       </picture>
     </a>
 </p>
+
 
 -----
 
