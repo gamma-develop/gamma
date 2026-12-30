@@ -8,7 +8,7 @@
 ![GitHub Workflow Status](https://shields.io)
 ![GitHub Contributors](https://shields.io)
 ![GitHub Repo Stars](https://shields.io)
-![GitHub License](https://shields.io)
+![GitHub License](https://camo.githubusercontent.com/90fb6bb5be8ef5a6299e6870fd461b88975e9f13cfeb00077a8d525545d4b009/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f6c6963656e73652f6c616d6264612d636c69656e742f6c616d6264613f6c6f676f3d67706c7633266c696e6b3d68747470732533412532462532467777772e676e752e6f72672532466c6963656e73657325324667706c2d332e302e656e2e68746d6c)
 
 Gamma is a free, open-source Minecraft Fabric utility mod focused on automation. This is a complete, ground-up rewrite of the original mod that you can find here: [Gamma Legacy](https://github.com).
 
