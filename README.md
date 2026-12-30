@@ -2,7 +2,7 @@
     <img src="assets/gamma_logo.jpg" style="width: 69%" alt="Gamma Logo">
 </p>
 
-![Minecraft]([https://shields.io](https://img.shields.io/badge/minecraft-1.21.11-brightgreen))
+![Minecraft](https://img.shields.io/badge/minecraft-1.21.11-brightgreen)
 ![GitHub Downloads](https://shields.io)
 ![Discord](https://img.shields.io/discord/834570721070022687?logo=Discord&logoColor=white&link=https%3A%2F%2Fdiscord.gg%2FMBAEzyFn)
 ![GitHub Workflow Status](https://shields.io)
