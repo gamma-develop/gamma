@@ -8,10 +8,6 @@
 Gamma is a free, open-source Minecraft Fabric utility mod focused on automation.
 
 <p align="center">
-    <a href="https://github.com"><img alt="Click Here to download the latest Gamma release" src="https://githubusercontent.com" width="70%" height="70%"></a>
-</p>
-
-<p align="center">
     <a href="https://discord.gg/3y3ah5BtjB">
       <picture>
         <source media="(prefers-color-scheme: light)" srcset="https://api.weblutions.com/discord/invite/3y3ah5BtjB/light">
@@ -19,8 +15,6 @@ Gamma is a free, open-source Minecraft Fabric utility mod focused on automation.
       </picture>
     </a>
 </p>
-
-Find our backup matrix space at [\#gamma-client:matrix.org](https://element.io).
 
 -----
 
